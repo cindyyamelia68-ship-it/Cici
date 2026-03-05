@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Maroon Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header class="hero">
+            <div class="overlay">
+                <p class="sub-title">The Wedding of</p>
+                <h1>Rizal & Cici</h1>
+                <p class="date">27 . 03 . 2026</p>
+            </div>
+        </header>
+
+        <section class="content">
+            <div class="invitation-text">
+                <p>Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami.</p>
+                
+                <div class="couple">
+                    <div class="bride-groom">
+                        <h2>Syafrizal</h2>
+                        <p>Putra dari Bpk. Azwardi & Ibu Nelismar</p>
+                    </div>
+                    <span class="ampersand">&</span>
+                    <div class="bride-groom">
+                        <h2>Hanaluci melia</h2>
+                        <p>Putri dari Alm Bpk. agusman toni & Ibu Mariayanti</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-info">
+                <div class="info-card">
+                    <h3>Akad Nikah</h3>
+                    <p>08.00 - 10.00 WIB</p>
+                    <p>Rumah</p>
+                </div>
+                <div class="info-card">
+                    <h3>Resepsi</h3>
+                    <p>11.00 - Selesai</p>
+                    <p>Jl. lahik parentok,desa sungai tutung kecamatan air hangat timur,kerinci</p>
+                </div>
+            </div>
+
+            <a href="#" class="btn-maps">Buka Google Maps</a>
+        </section>
+    </div>
+
+</body>
+</html>
